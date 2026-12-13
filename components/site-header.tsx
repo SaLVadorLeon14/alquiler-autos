@@ -15,7 +15,7 @@ export function SiteHeader() {
             className="transition-opacity hover:opacity-85"
             aria-label="AutoXpress Inicio"
           >
-            <BrandLogo />
+            <BrandLogo wordmarkClassName="hidden sm:inline" />
           </Link>
           <span className="hidden rounded-full bg-[#F2F2F7] px-2.5 py-0.5 text-xs font-medium text-[#6E6E73] sm:inline-flex">
             Lima

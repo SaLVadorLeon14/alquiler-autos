@@ -7,7 +7,7 @@ export function SiteFooter() {
       <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-4 px-4 py-8 text-sm text-[#6E6E73] sm:flex-row sm:items-center sm:px-6 lg:px-8">
         <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
           <BrandLogo
-            iconClassName="h-7 w-7 rounded-lg"
+            iconClassName="h-6 sm:h-7"
             wordmarkClassName="text-sm font-semibold"
           />
           <span>·</span>
