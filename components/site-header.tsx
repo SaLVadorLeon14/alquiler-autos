@@ -8,7 +8,7 @@ import { HeaderFavoritosLink } from "@/components/header-favoritos-link";
 export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 w-full border-b border-black/[0.06] bg-white/85 backdrop-blur-xl">
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-2 px-4 sm:gap-3 sm:px-6 lg:px-8">
         <div className="flex items-center gap-3">
           <Link
             href="/"
@@ -22,16 +22,15 @@ export function SiteHeader() {
           </span>
         </div>
 
-        <nav className="flex items-center gap-1.5 sm:gap-2">
+        <nav className="flex items-center gap-1 sm:gap-2">
           <HeaderFavoritosLink />
 
           <Link
             href="/publicar"
-            className="inline-flex h-9 items-center gap-1.5 rounded-full border border-[#E5E5EA] bg-white px-3.5 text-sm font-medium text-[#1D1D1F] shadow-sm transition hover:border-[#0071E3]/40 hover:text-[#0071E3]"
+            className="inline-flex h-9 w-9 items-center justify-center gap-1.5 rounded-full border border-[#E5E5EA] bg-white text-sm font-medium text-[#1D1D1F] shadow-sm transition hover:border-[#0071E3]/40 hover:text-[#0071E3] md:w-auto md:px-3.5"
           >
             <Plus className="h-4 w-4 text-[#0071E3]" />
-            <span className="hidden sm:inline">Publicar auto</span>
-            <span className="sm:hidden">Publicar</span>
+            <span className="sr-only md:not-sr-only">Publicar auto</span>
           </Link>
 
           <Suspense

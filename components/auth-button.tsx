@@ -12,16 +12,16 @@ export async function AuthButton() {
   }
 
   return (
-    <div className="flex items-center gap-2">
+    <div className="flex items-center gap-1 sm:gap-2">
       <Link
         href="/auth/login"
-        className="inline-flex h-9 items-center justify-center rounded-full px-3.5 text-sm font-medium text-[#1D1D1F] transition hover:bg-black/5"
+        className="inline-flex h-9 items-center justify-center whitespace-nowrap rounded-full px-2 text-[13px] sm:px-3.5 sm:text-sm font-medium text-[#1D1D1F] transition hover:bg-black/5"
       >
         Iniciar sesión
       </Link>
       <Link
         href="/auth/sign-up"
-        className="inline-flex h-9 items-center justify-center rounded-full bg-[#0071E3] px-4 text-sm font-medium text-white shadow-sm transition hover:bg-[#0077ED]"
+        className="inline-flex h-9 items-center justify-center whitespace-nowrap rounded-full bg-[#0071E3] px-2.5 text-[13px] sm:px-4 sm:text-sm font-medium text-white shadow-sm transition hover:bg-[#0077ED]"
       >
         Registrarse
       </Link>

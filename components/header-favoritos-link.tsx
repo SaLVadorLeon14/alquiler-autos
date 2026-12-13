@@ -11,7 +11,7 @@ export function HeaderFavoritosLink() {
   return (
     <Link
       href="/?favoritos=1"
-      className="relative inline-flex h-9 items-center gap-1.5 rounded-full px-3 text-sm font-medium text-[#1D1D1F] transition hover:bg-black/5"
+      className="relative inline-flex h-9 items-center gap-1.5 rounded-full px-2 text-sm sm:px-3 font-medium text-[#1D1D1F] transition hover:bg-black/5"
       title="Ver autos favoritos"
     >
       <Heart className="h-4 w-4 text-[#6E6E73]" />
