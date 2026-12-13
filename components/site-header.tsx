@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { Suspense } from "react";
-import { Car, Plus } from "lucide-react";
+import { Plus } from "lucide-react";
 import { AuthButton } from "@/components/auth-button";
+import { BrandLogo } from "@/components/brand-logo";
 import { HeaderFavoritosLink } from "@/components/header-favoritos-link";
 
 export function SiteHeader() {
@@ -11,14 +12,10 @@ export function SiteHeader() {
         <div className="flex items-center gap-3">
           <Link
             href="/"
-            className="flex items-center gap-2.5 transition-opacity hover:opacity-85"
+            className="transition-opacity hover:opacity-85"
+            aria-label="AutoXpress Inicio"
           >
-            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#0071E3] text-white shadow-sm">
-              <Car className="h-5 w-5" />
-            </span>
-            <span className="text-lg font-semibold tracking-tight text-[#1D1D1F]">
-              AutoXpress
-            </span>
+            <BrandLogo />
           </Link>
           <span className="hidden rounded-full bg-[#F2F2F7] px-2.5 py-0.5 text-xs font-medium text-[#6E6E73] sm:inline-flex">
             Lima

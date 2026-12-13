@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { ArrowLeft, Car } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
+import { BrandLogo } from "@/components/brand-logo";
 
 export default function AuthLayout({
   children,
@@ -12,14 +13,10 @@ export default function AuthLayout({
         <div className="mx-auto flex max-w-5xl items-center justify-between">
           <Link
             href="/"
-            className="inline-flex items-center gap-2.5 transition-opacity hover:opacity-80"
+            className="transition-opacity hover:opacity-80"
+            aria-label="AutoXpress Inicio"
           >
-            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#0071E3] text-white shadow-sm">
-              <Car className="h-5 w-5" />
-            </span>
-            <span className="text-lg font-semibold tracking-tight text-[#1D1D1F]">
-              AutoXpress
-            </span>
+            <BrandLogo />
           </Link>
 
           <Link
